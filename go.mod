@@ -2,7 +2,7 @@ module github.com/renevo/hellosite
 
 go 1.26.0
 
-require github.com/renevo/bootstrap v0.8.0
+require github.com/renevo/bootstrap v0.9.0
 
 require (
 	github.com/agext/levenshtein v1.2.3 // indirect
